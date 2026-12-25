@@ -1,35 +1,35 @@
 # Proud Cat, Obvious Crime Scene
 
-[![make.fun](https://make.fun/badge/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8.svg)](https://make.fun/c/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8)
-[![rank](https://make.fun/badge/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8/dankurniaone/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8/rank.svg)](https://make.fun/c/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8)
-[![reward](https://make.fun/badge/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8/dankurniaone/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8/reward.svg)](https://make.fun/c/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8)
+[![make.fun bounty](https://make.fun/badge/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8.svg)](https://make.fun/bounty/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8)
+[![rank](https://make.fun/badge/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8/dankurniaone/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8/rank.svg)](https://make.fun/bounty/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8)
+[![reward](https://make.fun/badge/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8/dankurniaone/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8/reward.svg)](https://make.fun/bounty/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8)
 
-One wordless picture for the make.fun bounty above. A cat sits chest out
-and chin up, looking straight at you like nothing happened. Next to it a
-flowerpot lies on its side, soil is spilled across the floor, paw prints
-lead from the mess back to the cat, and two blank yellow evidence markers
-stand in the dirt. There is no text in the image.
+One wordless picture for the make.fun bounty above. An orange cat sits
+up tall with its chin raised and its eyes half closed, looking at you
+like the whole thing is beneath it. There is a leaf on its head. Next
+to it a terracotta pot lies on its side, the plant spilled across the
+floor, and a trail of soil and paw prints runs from the pot back to
+the cat's dirty front paw. There is no text in the image.
 
-Run it with `python3 main.py`. The program uses only the standard library.
-It copies the committed `entry.png` (1024 by 640) to `MAKEFUN_OUTPUT_DIR`,
-to `/output`, and to `./output`, skipping any path it cannot write.
+Run it with `python3 main.py`. The program uses only the standard
+library. It copies the committed `entry.png` (1024 by 640) to
+`MAKEFUN_OUTPUT_DIR`, to `/output`, and to `./output`, skipping any
+path it cannot write.
 
 ## How the picture was made
 
-This is a photo composite, not an image-model generation. Two freely
-licensed photos from Wikimedia Commons were cut out and staged on a
-painted wall and floor:
+Round 1 was a composite of two Wikimedia Commons photos staged on a
+painted background, with yellow evidence markers painted in. It
+placed 1270 of 1334 in the blind round. The pot read as a flat orange
+shape cut off at the edge, the plant was a dark tangle, the markers
+meant nothing at small size, and the cat's paws were clean, so nothing
+connected the cat to the mess.
 
-- Cat: "Orange tabby cat sitting on fallen leaves-Hisashi-01.jpg" by
-  Hisashi from Japan, CC BY-SA 2.0.
-  https://commons.wikimedia.org/wiki/File:Orange_tabby_cat_sitting_on_fallen_leaves-Hisashi-01.jpg
-- Plant and pot: "Modern faux plant in white pot on a kitchen countertop,
-  enhancing decor.jpg" by Bhullargraphic, CC BY-SA 4.0.
-  https://commons.wikimedia.org/wiki/File:Modern_faux_plant_in_white_pot_on_a_kitchen_countertop,_enhancing_decor.jpg
-
-Changes made here: both subjects were cut out of their original scenes,
-the white pot was recoloured terracotta and tipped onto its side, and the
-soil spill, paw-print trail, evidence markers, shadows and background
-were painted in to stage the scene. The composite image is shared under
-the same CC BY-SA terms as its sources, with the credits above. The code
-in this repo is MIT, see LICENSE.
+Round 2 is an original illustration drawn with code, not a photograph
+and not an image-model generation. An image generation attempt was
+blocked, and no freely licensed photo turned up that already showed a
+cat beside a toppled pot with spilled soil, so the scene was drawn as
+one flat illustration with big shapes: one cat, one fallen pot, one
+soil trail to one dirty paw. The drawing code is not part of the
+entry; `main.py` only copies the finished `entry.png`. The code in
+this repo is MIT, see LICENSE.
